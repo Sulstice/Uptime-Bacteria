@@ -32,7 +32,7 @@
     "timeDay": 890,
     "timeWeek": 912,
     "timeMonth": 816,
-    "timeYear": 1011,
+    "timeYear": 1012,
     "dailyMinutesDown": {}
   },
   {
@@ -68,7 +68,7 @@
     "timeDay": 928,
     "timeWeek": 907,
     "timeMonth": 1719,
-    "timeYear": 1209,
+    "timeYear": 1210,
     "dailyMinutesDown": {}
   },
   {
@@ -86,7 +86,7 @@
     "timeDay": 1112,
     "timeWeek": 3798,
     "timeMonth": 3759,
-    "timeYear": 1466,
+    "timeYear": 1468,
     "dailyMinutesDown": {}
   },
   {
@@ -104,7 +104,7 @@
     "timeDay": 186,
     "timeWeek": 288,
     "timeMonth": 346,
-    "timeYear": 470,
+    "timeYear": 471,
     "dailyMinutesDown": {}
   },
   {
@@ -121,8 +121,8 @@
     "time": 4119,
     "timeDay": 58232,
     "timeWeek": 17782,
-    "timeMonth": 8710,
-    "timeYear": 4381,
+    "timeMonth": 8814,
+    "timeYear": 4383,
     "dailyMinutesDown": {}
   },
   {
@@ -166,7 +166,7 @@
     "url": "https://mbgd.nibb.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/mbgd.nibb.ac.jp.ico",
     "slug": "microbial-genome-database",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -176,7 +176,7 @@
     "timeDay": 1759,
     "timeWeek": 5393,
     "timeMonth": 2285,
-    "timeYear": 2145,
+    "timeYear": 2146,
     "dailyMinutesDown": {}
   },
   {
@@ -230,7 +230,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 738,
+    "timeYear": 739,
     "dailyMinutesDown": {}
   },
   {
@@ -248,7 +248,7 @@
     "timeDay": 419,
     "timeWeek": 501,
     "timeMonth": 5404,
-    "timeYear": 3096,
+    "timeYear": 3101,
     "dailyMinutesDown": {}
   },
   {
@@ -284,7 +284,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1069,
+    "timeYear": 1071,
     "dailyMinutesDown": {}
   }
 ]
