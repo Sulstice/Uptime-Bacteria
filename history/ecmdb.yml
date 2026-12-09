@@ -1,7 +1,7 @@
 url: https://ecmdb.ca/
-status: down
-code: 502
-responseTime: 356
-lastUpdated: 2026-12-09T07:43:18.303Z
+status: up
+code: 200
+responseTime: 539
+lastUpdated: 2026-12-09T08:10:39.197Z
 startTime: 2022-05-22T07:00:27.000Z
 generator: Upptime <https://github.com/upptime/upptime>
