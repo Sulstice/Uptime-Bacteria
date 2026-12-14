@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1199,
-    "timeDay": 805,
-    "timeWeek": 928,
-    "timeMonth": 998,
-    "timeYear": 1157,
+    "timeDay": 1034,
+    "timeWeek": 944,
+    "timeMonth": 992,
+    "timeYear": 1155,
     "dailyMinutesDown": {}
   },
   {
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1021,
-    "timeDay": 907,
-    "timeWeek": 830,
-    "timeMonth": 823,
-    "timeYear": 1010,
+    "timeDay": 848,
+    "timeWeek": 790,
+    "timeMonth": 825,
+    "timeYear": 1011,
     "dailyMinutesDown": {}
   },
   {
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 316,
-    "timeDay": 85,
-    "timeWeek": 67,
-    "timeMonth": 62,
-    "timeYear": 231,
+    "timeDay": 145,
+    "timeWeek": 56,
+    "timeMonth": 58,
+    "timeYear": 230,
     "dailyMinutesDown": {}
   },
   {
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1144,
-    "timeDay": 5025,
-    "timeWeek": 2190,
-    "timeMonth": 2005,
-    "timeYear": 1231,
+    "timeDay": 9052,
+    "timeWeek": 2331,
+    "timeMonth": 2042,
+    "timeYear": 1232,
     "dailyMinutesDown": {}
   },
   {
@@ -83,10 +83,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1659,
-    "timeDay": 9471,
+    "timeDay": 650,
     "timeWeek": 11929,
-    "timeMonth": 5836,
-    "timeYear": 1656,
+    "timeMonth": 6004,
+    "timeYear": 1659,
     "dailyMinutesDown": {}
   },
   {
@@ -101,10 +101,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 449,
-    "timeDay": 160,
-    "timeWeek": 259,
-    "timeMonth": 322,
-    "timeYear": 469,
+    "timeDay": 179,
+    "timeWeek": 281,
+    "timeMonth": 319,
+    "timeYear": 468,
     "dailyMinutesDown": {}
   },
   {
@@ -112,16 +112,16 @@
     "url": "https://bacteria.ensembl.org/species.html",
     "icon": "https://icons.duckduckgo.com/ip3/bacteria.ensembl.org.ico",
     "slug": "ensembl-bacteria",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 4130,
-    "timeDay": 1975,
-    "timeWeek": 12942,
-    "timeMonth": 9149,
+    "timeDay": 2077,
+    "timeWeek": 10931,
+    "timeMonth": 9106,
     "timeYear": 4391,
     "dailyMinutesDown": {}
   },
@@ -137,10 +137,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 721,
-    "timeDay": 582,
-    "timeWeek": 534,
-    "timeMonth": 522,
-    "timeYear": 660,
+    "timeDay": 627,
+    "timeWeek": 524,
+    "timeMonth": 521,
+    "timeYear": 659,
     "dailyMinutesDown": {}
   },
   {
@@ -155,9 +155,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1449,
-    "timeDay": 405,
-    "timeWeek": 482,
-    "timeMonth": 524,
+    "timeDay": 355,
+    "timeWeek": 475,
+    "timeMonth": 521,
     "timeYear": 1461,
     "dailyMinutesDown": {}
   },
@@ -173,10 +173,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2157,
-    "timeDay": 1686,
-    "timeWeek": 7824,
-    "timeMonth": 3578,
-    "timeYear": 2224,
+    "timeDay": 1613,
+    "timeWeek": 8840,
+    "timeMonth": 3638,
+    "timeYear": 2225,
     "dailyMinutesDown": {}
   },
   {
@@ -191,9 +191,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 519,
-    "timeDay": 400,
-    "timeWeek": 338,
-    "timeMonth": 349,
+    "timeDay": 493,
+    "timeWeek": 333,
+    "timeMonth": 347,
     "timeYear": 477,
     "dailyMinutesDown": {}
   },
@@ -209,8 +209,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 100,
-    "timeDay": 30,
-    "timeWeek": 33,
+    "timeDay": 34,
+    "timeWeek": 35,
     "timeMonth": 46,
     "timeYear": 80,
     "dailyMinutesDown": {}
@@ -230,7 +230,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 728,
+    "timeYear": 730,
     "dailyMinutesDown": {}
   },
   {
@@ -245,10 +245,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 3220,
-    "timeDay": 327,
-    "timeWeek": 820,
-    "timeMonth": 4740,
-    "timeYear": 3125,
+    "timeDay": 340,
+    "timeWeek": 893,
+    "timeMonth": 4350,
+    "timeYear": 3139,
     "dailyMinutesDown": {}
   },
   {
@@ -263,10 +263,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1968,
-    "timeDay": 606,
-    "timeWeek": 840,
-    "timeMonth": 803,
-    "timeYear": 1912,
+    "timeDay": 772,
+    "timeWeek": 823,
+    "timeMonth": 798,
+    "timeYear": 1911,
     "dailyMinutesDown": {}
   },
   {
@@ -284,7 +284,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1072,
+    "timeYear": 1075,
     "dailyMinutesDown": {}
   }
 ]
