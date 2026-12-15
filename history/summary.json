@@ -31,8 +31,8 @@
     "time": 1021,
     "timeDay": 863,
     "timeWeek": 801,
-    "timeMonth": 826,
-    "timeYear": 1011,
+    "timeMonth": 830,
+    "timeYear": 1012,
     "dailyMinutesDown": {}
   },
   {
@@ -49,7 +49,7 @@
     "time": 314,
     "timeDay": 40,
     "timeWeek": 54,
-    "timeMonth": 58,
+    "timeMonth": 59,
     "timeYear": 229,
     "dailyMinutesDown": {}
   },
@@ -67,8 +67,8 @@
     "time": 1145,
     "timeDay": 678,
     "timeWeek": 2095,
-    "timeMonth": 1998,
-    "timeYear": 1231,
+    "timeMonth": 2037,
+    "timeYear": 1232,
     "dailyMinutesDown": {}
   },
   {
@@ -85,8 +85,8 @@
     "time": 1657,
     "timeDay": 517,
     "timeWeek": 11930,
-    "timeMonth": 5837,
-    "timeYear": 1656,
+    "timeMonth": 5262,
+    "timeYear": 1658,
     "dailyMinutesDown": {}
   },
   {
@@ -103,7 +103,7 @@
     "time": 449,
     "timeDay": 290,
     "timeWeek": 282,
-    "timeMonth": 318,
+    "timeMonth": 315,
     "timeYear": 468,
     "dailyMinutesDown": {}
   },
@@ -121,8 +121,8 @@
     "time": 4131,
     "timeDay": 1971,
     "timeWeek": 9967,
-    "timeMonth": 8963,
-    "timeYear": 4390,
+    "timeMonth": 8912,
+    "timeYear": 4392,
     "dailyMinutesDown": {}
   },
   {
@@ -139,8 +139,8 @@
     "time": 721,
     "timeDay": 540,
     "timeWeek": 526,
-    "timeMonth": 522,
-    "timeYear": 659,
+    "timeMonth": 526,
+    "timeYear": 658,
     "dailyMinutesDown": {}
   },
   {
@@ -157,7 +157,7 @@
     "time": 1449,
     "timeDay": 416,
     "timeWeek": 467,
-    "timeMonth": 518,
+    "timeMonth": 513,
     "timeYear": 1460,
     "dailyMinutesDown": {}
   },
@@ -175,8 +175,8 @@
     "time": 2157,
     "timeDay": 1660,
     "timeWeek": 7814,
-    "timeMonth": 3580,
-    "timeYear": 2224,
+    "timeMonth": 3651,
+    "timeYear": 2223,
     "dailyMinutesDown": {}
   },
   {
@@ -193,7 +193,7 @@
     "time": 519,
     "timeDay": 538,
     "timeWeek": 362,
-    "timeMonth": 354,
+    "timeMonth": 360,
     "timeYear": 477,
     "dailyMinutesDown": {}
   },
@@ -238,17 +238,17 @@
     "url": "https://ecmdb.ca/",
     "icon": "https://icons.duckduckgo.com/ip3/ecmdb.ca.ico",
     "slug": "ecmdb",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 3219,
+    "time": 3223,
     "timeDay": 311,
     "timeWeek": 828,
-    "timeMonth": 4241,
-    "timeYear": 3133,
+    "timeMonth": 4345,
+    "timeYear": 3138,
     "dailyMinutesDown": {}
   },
   {
@@ -265,7 +265,7 @@
     "time": 1967,
     "timeDay": 787,
     "timeWeek": 818,
-    "timeMonth": 797,
+    "timeMonth": 795,
     "timeYear": 1908,
     "dailyMinutesDown": {}
   },
@@ -284,7 +284,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1075,
+    "timeYear": 1076,
     "dailyMinutesDown": {}
   }
 ]
