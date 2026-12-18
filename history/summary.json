@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 1194,
     "timeDay": 1116,
-    "timeWeek": 836,
+    "timeWeek": 847,
     "timeMonth": 958,
     "timeYear": 1151,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 1021,
     "timeDay": 687,
-    "timeWeek": 862,
+    "timeWeek": 870,
     "timeMonth": 846,
     "timeYear": 1011,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 310,
     "timeDay": 84,
-    "timeWeek": 57,
+    "timeWeek": 59,
     "timeMonth": 59,
     "timeYear": 224,
     "dailyMinutesDown": {}
@@ -66,9 +66,9 @@
     "uptimeYear": "100.00%",
     "time": 1144,
     "timeDay": 724,
-    "timeWeek": 1836,
+    "timeWeek": 1969,
     "timeMonth": 1967,
-    "timeYear": 1230,
+    "timeYear": 1204,
     "dailyMinutesDown": {}
   },
   {
@@ -76,17 +76,17 @@
     "url": "https://biocyc.org",
     "icon": "https://icons.duckduckgo.com/ip3/biocyc.org.ico",
     "slug": "biocyc-genome-database",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1615,
-    "timeDay": 277,
-    "timeWeek": 4046,
-    "timeMonth": 4961,
-    "timeYear": 1657,
+    "time": 1590,
+    "timeDay": 546,
+    "timeWeek": 2811,
+    "timeMonth": 4835,
+    "timeYear": 1655,
     "dailyMinutesDown": {}
   },
   {
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 449,
     "timeDay": 357,
-    "timeWeek": 327,
+    "timeWeek": 325,
     "timeMonth": 316,
     "timeYear": 469,
     "dailyMinutesDown": {}
@@ -120,9 +120,9 @@
     "uptimeYear": "100.00%",
     "time": 4144,
     "timeDay": 2992,
-    "timeWeek": 3878,
-    "timeMonth": 9240,
-    "timeYear": 4402,
+    "timeWeek": 4006,
+    "timeMonth": 9411,
+    "timeYear": 4403,
     "dailyMinutesDown": {}
   },
   {
@@ -138,7 +138,7 @@
     "uptimeYear": "100.00%",
     "time": 718,
     "timeDay": 349,
-    "timeWeek": 533,
+    "timeWeek": 535,
     "timeMonth": 526,
     "timeYear": 654,
     "dailyMinutesDown": {}
@@ -156,7 +156,7 @@
     "uptimeYear": "100.00%",
     "time": 1450,
     "timeDay": 840,
-    "timeWeek": 548,
+    "timeWeek": 552,
     "timeMonth": 525,
     "timeYear": 1458,
     "dailyMinutesDown": {}
@@ -174,7 +174,7 @@
     "uptimeYear": "100.00%",
     "time": 2157,
     "timeDay": 1149,
-    "timeWeek": 3990,
+    "timeWeek": 1585,
     "timeMonth": 3601,
     "timeYear": 2220,
     "dailyMinutesDown": {}
@@ -192,7 +192,7 @@
     "uptimeYear": "100.00%",
     "time": 518,
     "timeDay": 274,
-    "timeWeek": 433,
+    "timeWeek": 437,
     "timeMonth": 374,
     "timeYear": 476,
     "dailyMinutesDown": {}
@@ -210,7 +210,7 @@
     "uptimeYear": "100.00%",
     "time": 100,
     "timeDay": 33,
-    "timeWeek": 72,
+    "timeWeek": 76,
     "timeMonth": 50,
     "timeYear": 80,
     "dailyMinutesDown": {}
@@ -246,8 +246,8 @@
     "uptimeYear": "100.00%",
     "time": 3221,
     "timeDay": 0,
-    "timeWeek": 331,
-    "timeMonth": 4703,
+    "timeWeek": 322,
+    "timeMonth": 4836,
     "timeYear": 3162,
     "dailyMinutesDown": {}
   },
@@ -264,7 +264,7 @@
     "uptimeYear": "100.00%",
     "time": 1961,
     "timeDay": 0,
-    "timeWeek": 697,
+    "timeWeek": 661,
     "timeMonth": 771,
     "timeYear": 1897,
     "dailyMinutesDown": {}
