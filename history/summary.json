@@ -14,7 +14,7 @@
     "timeDay": 1116,
     "timeWeek": 847,
     "timeMonth": 958,
-    "timeYear": 1151,
+    "timeYear": 1150,
     "dailyMinutesDown": {}
   },
   {
@@ -32,7 +32,7 @@
     "timeDay": 687,
     "timeWeek": 870,
     "timeMonth": 846,
-    "timeYear": 1011,
+    "timeYear": 1012,
     "dailyMinutesDown": {}
   },
   {
@@ -50,7 +50,7 @@
     "timeDay": 84,
     "timeWeek": 59,
     "timeMonth": 59,
-    "timeYear": 224,
+    "timeYear": 222,
     "dailyMinutesDown": {}
   },
   {
@@ -67,7 +67,7 @@
     "time": 1144,
     "timeDay": 724,
     "timeWeek": 1969,
-    "timeMonth": 1967,
+    "timeMonth": 1191,
     "timeYear": 1204,
     "dailyMinutesDown": {}
   },
@@ -85,8 +85,8 @@
     "time": 1590,
     "timeDay": 546,
     "timeWeek": 2811,
-    "timeMonth": 4835,
-    "timeYear": 1655,
+    "timeMonth": 4969,
+    "timeYear": 1658,
     "dailyMinutesDown": {}
   },
   {
@@ -122,7 +122,7 @@
     "timeDay": 2992,
     "timeWeek": 4006,
     "timeMonth": 9546,
-    "timeYear": 4403,
+    "timeYear": 4405,
     "dailyMinutesDown": {}
   },
   {
@@ -166,16 +166,16 @@
     "url": "https://mbgd.nibb.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/mbgd.nibb.ac.jp.ico",
     "slug": "microbial-genome-database",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2158,
-    "timeDay": 1149,
-    "timeWeek": 1585,
-    "timeMonth": 3601,
+    "timeDay": 1403,
+    "timeWeek": 1594,
+    "timeMonth": 3546,
     "timeYear": 2220,
     "dailyMinutesDown": {}
   },
@@ -194,7 +194,7 @@
     "timeDay": 274,
     "timeWeek": 437,
     "timeMonth": 374,
-    "timeYear": 476,
+    "timeYear": 475,
     "dailyMinutesDown": {}
   },
   {
@@ -212,7 +212,7 @@
     "timeDay": 33,
     "timeWeek": 76,
     "timeMonth": 50,
-    "timeYear": 80,
+    "timeYear": 79,
     "dailyMinutesDown": {}
   },
   {
@@ -230,7 +230,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 731,
+    "timeYear": 732,
     "dailyMinutesDown": {}
   },
   {
@@ -248,7 +248,7 @@
     "timeDay": 0,
     "timeWeek": 322,
     "timeMonth": 4836,
-    "timeYear": 3162,
+    "timeYear": 3167,
     "dailyMinutesDown": {}
   },
   {
@@ -266,7 +266,7 @@
     "timeDay": 0,
     "timeWeek": 661,
     "timeMonth": 771,
-    "timeYear": 1897,
+    "timeYear": 1896,
     "dailyMinutesDown": {}
   },
   {
@@ -284,7 +284,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1081,
+    "timeYear": 1082,
     "dailyMinutesDown": {}
   }
 ]
