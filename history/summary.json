@@ -76,17 +76,17 @@
     "url": "https://biocyc.org",
     "icon": "https://icons.duckduckgo.com/ip3/biocyc.org.ico",
     "slug": "biocyc-genome-database",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1590,
-    "timeDay": 309,
-    "timeWeek": 1143,
-    "timeMonth": 5294,
-    "timeYear": 1659,
+    "time": 1589,
+    "timeDay": 399,
+    "timeWeek": 1070,
+    "timeMonth": 5144,
+    "timeYear": 1656,
     "dailyMinutesDown": {}
   },
   {
@@ -121,7 +121,7 @@
     "time": 4145,
     "timeDay": 2397,
     "timeWeek": 4429,
-    "timeMonth": 8613,
+    "timeMonth": 8758,
     "timeYear": 4421,
     "dailyMinutesDown": {}
   },
@@ -175,7 +175,7 @@
     "time": 2158,
     "timeDay": 1597,
     "timeWeek": 1679,
-    "timeMonth": 3543,
+    "timeMonth": 3602,
     "timeYear": 2217,
     "dailyMinutesDown": {}
   },
@@ -248,7 +248,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 4432,
-    "timeYear": 3203,
+    "timeYear": 3212,
     "dailyMinutesDown": {}
   },
   {
