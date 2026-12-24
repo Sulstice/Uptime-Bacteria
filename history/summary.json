@@ -13,7 +13,7 @@
     "time": 1185,
     "timeDay": 691,
     "timeWeek": 826,
-    "timeMonth": 911,
+    "timeMonth": 891,
     "timeYear": 1142,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 1021,
     "timeDay": 847,
     "timeWeek": 843,
-    "timeMonth": 857,
+    "timeMonth": 860,
     "timeYear": 1011,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 303,
     "timeDay": 37,
     "timeWeek": 73,
-    "timeMonth": 64,
+    "timeMonth": 65,
     "timeYear": 217,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 1143,
     "timeDay": 741,
     "timeWeek": 784,
-    "timeMonth": 1135,
+    "timeMonth": 1145,
     "timeYear": 1203,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 1587,
     "timeDay": 477,
     "timeWeek": 1051,
-    "timeMonth": 4945,
+    "timeMonth": 5086,
     "timeYear": 1656,
     "dailyMinutesDown": {}
   },
@@ -103,7 +103,7 @@
     "time": 447,
     "timeDay": 153,
     "timeWeek": 238,
-    "timeMonth": 285,
+    "timeMonth": 283,
     "timeYear": 467,
     "dailyMinutesDown": {}
   },
@@ -112,17 +112,17 @@
     "url": "https://bacteria.ensembl.org/species.html",
     "icon": "https://icons.duckduckgo.com/ip3/bacteria.ensembl.org.ico",
     "slug": "ensembl-bacteria",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 4153,
-    "timeDay": 5510,
-    "timeWeek": 3383,
-    "timeMonth": 8517,
-    "timeYear": 4431,
+    "timeDay": 4650,
+    "timeWeek": 3252,
+    "timeMonth": 8531,
+    "timeYear": 4429,
     "dailyMinutesDown": {}
   },
   {
@@ -157,7 +157,7 @@
     "time": 1451,
     "timeDay": 501,
     "timeWeek": 568,
-    "timeMonth": 523,
+    "timeMonth": 524,
     "timeYear": 1453,
     "dailyMinutesDown": {}
   },
@@ -166,7 +166,7 @@
     "url": "https://mbgd.nibb.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/mbgd.nibb.ac.jp.ico",
     "slug": "microbial-genome-database",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -175,7 +175,7 @@
     "time": 2159,
     "timeDay": 1918,
     "timeWeek": 1762,
-    "timeMonth": 3521,
+    "timeMonth": 3572,
     "timeYear": 2218,
     "dailyMinutesDown": {}
   },
@@ -193,7 +193,7 @@
     "time": 519,
     "timeDay": 689,
     "timeWeek": 524,
-    "timeMonth": 408,
+    "timeMonth": 412,
     "timeYear": 475,
     "dailyMinutesDown": {}
   },
@@ -247,7 +247,7 @@
     "time": 3234,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 4575,
+    "timeMonth": 4742,
     "timeYear": 3222,
     "dailyMinutesDown": {}
   },
@@ -265,7 +265,7 @@
     "time": 1962,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 768,
+    "timeMonth": 771,
     "timeYear": 1894,
     "dailyMinutesDown": {}
   },
