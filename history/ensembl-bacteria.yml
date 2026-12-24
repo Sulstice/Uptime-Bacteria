@@ -1,7 +1,7 @@
 url: https://bacteria.ensembl.org/species.html
-status: down
-code: 500
-responseTime: 1135
-lastUpdated: 2026-12-23T21:40:56.148Z
+status: up
+code: 200
+responseTime: 7879
+lastUpdated: 2026-12-24T01:56:03.160Z
 startTime: 2022-05-22T07:00:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
