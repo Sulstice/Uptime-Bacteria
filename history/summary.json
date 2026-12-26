@@ -13,7 +13,7 @@
     "time": 1187,
     "timeDay": 820,
     "timeWeek": 1039,
-    "timeMonth": 939,
+    "timeMonth": 932,
     "timeYear": 1144,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 1021,
     "timeDay": 1018,
     "timeWeek": 846,
-    "timeMonth": 856,
+    "timeMonth": 866,
     "timeYear": 1010,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 1143,
     "timeDay": 988,
     "timeWeek": 878,
-    "timeMonth": 1132,
+    "timeMonth": 1130,
     "timeYear": 1203,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 1586,
     "timeDay": 552,
     "timeWeek": 1095,
-    "timeMonth": 3979,
+    "timeMonth": 4094,
     "timeYear": 1655,
     "dailyMinutesDown": {}
   },
@@ -103,7 +103,7 @@
     "time": 447,
     "timeDay": 162,
     "timeWeek": 247,
-    "timeMonth": 285,
+    "timeMonth": 280,
     "timeYear": 466,
     "dailyMinutesDown": {}
   },
@@ -112,17 +112,17 @@
     "url": "https://bacteria.ensembl.org/species.html",
     "icon": "https://icons.duckduckgo.com/ip3/bacteria.ensembl.org.ico",
     "slug": "ensembl-bacteria",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 4159,
-    "timeDay": 6550,
-    "timeWeek": 3698,
-    "timeMonth": 7430,
-    "timeYear": 4433,
+    "timeDay": 4010,
+    "timeWeek": 3512,
+    "timeMonth": 7397,
+    "timeYear": 4431,
     "dailyMinutesDown": {}
   },
   {
@@ -139,7 +139,7 @@
     "time": 713,
     "timeDay": 638,
     "timeWeek": 514,
-    "timeMonth": 533,
+    "timeMonth": 537,
     "timeYear": 645,
     "dailyMinutesDown": {}
   },
@@ -157,7 +157,7 @@
     "time": 1451,
     "timeDay": 395,
     "timeWeek": 554,
-    "timeMonth": 529,
+    "timeMonth": 539,
     "timeYear": 1452,
     "dailyMinutesDown": {}
   },
@@ -175,7 +175,7 @@
     "time": 2158,
     "timeDay": 2042,
     "timeWeek": 1714,
-    "timeMonth": 3474,
+    "timeMonth": 3528,
     "timeYear": 2219,
     "dailyMinutesDown": {}
   },
@@ -193,7 +193,7 @@
     "time": 518,
     "timeDay": 672,
     "timeWeek": 524,
-    "timeMonth": 417,
+    "timeMonth": 424,
     "timeYear": 474,
     "dailyMinutesDown": {}
   },
@@ -247,7 +247,7 @@
     "time": 3202,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 3107,
+    "timeMonth": 3215,
     "timeYear": 3233,
     "dailyMinutesDown": {}
   },
@@ -265,8 +265,8 @@
     "time": 1958,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 763,
-    "timeYear": 1893,
+    "timeMonth": 761,
+    "timeYear": 1892,
     "dailyMinutesDown": {}
   },
   {
