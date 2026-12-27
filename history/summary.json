@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1187,
-    "timeDay": 820,
-    "timeWeek": 1039,
-    "timeMonth": 932,
-    "timeYear": 1144,
+    "time": 1186,
+    "timeDay": 865,
+    "timeWeek": 1033,
+    "timeMonth": 931,
+    "timeYear": 1143,
     "dailyMinutesDown": {}
   },
   {
@@ -28,10 +28,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1021,
-    "timeDay": 1018,
-    "timeWeek": 846,
-    "timeMonth": 866,
+    "time": 1020,
+    "timeDay": 892,
+    "timeWeek": 827,
+    "timeMonth": 862,
     "timeYear": 1010,
     "dailyMinutesDown": {}
   },
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 302,
-    "timeDay": 114,
-    "timeWeek": 76,
-    "timeMonth": 70,
-    "timeYear": 214,
+    "time": 301,
+    "timeDay": 96,
+    "timeWeek": 64,
+    "timeMonth": 71,
+    "timeYear": 213,
     "dailyMinutesDown": {}
   },
   {
@@ -65,9 +65,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1143,
-    "timeDay": 988,
-    "timeWeek": 878,
-    "timeMonth": 1130,
+    "timeDay": 944,
+    "timeWeek": 865,
+    "timeMonth": 1122,
     "timeYear": 1203,
     "dailyMinutesDown": {}
   },
@@ -82,11 +82,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1586,
-    "timeDay": 552,
-    "timeWeek": 1095,
-    "timeMonth": 4094,
-    "timeYear": 1655,
+    "time": 1536,
+    "timeDay": 508,
+    "timeWeek": 1089,
+    "timeMonth": 3984,
+    "timeYear": 1653,
     "dailyMinutesDown": {}
   },
   {
@@ -100,11 +100,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 447,
-    "timeDay": 162,
-    "timeWeek": 247,
-    "timeMonth": 280,
-    "timeYear": 466,
+    "time": 448,
+    "timeDay": 269,
+    "timeWeek": 250,
+    "timeMonth": 283,
+    "timeYear": 467,
     "dailyMinutesDown": {}
   },
   {
@@ -119,10 +119,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 4160,
-    "timeDay": 3657,
-    "timeWeek": 3469,
-    "timeMonth": 7293,
-    "timeYear": 4430,
+    "timeDay": 3330,
+    "timeWeek": 3456,
+    "timeMonth": 7181,
+    "timeYear": 4431,
     "dailyMinutesDown": {}
   },
   {
@@ -136,11 +136,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 713,
-    "timeDay": 638,
-    "timeWeek": 514,
-    "timeMonth": 537,
-    "timeYear": 645,
+    "time": 712,
+    "timeDay": 572,
+    "timeWeek": 516,
+    "timeMonth": 536,
+    "timeYear": 644,
     "dailyMinutesDown": {}
   },
   {
@@ -155,9 +155,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1451,
-    "timeDay": 395,
-    "timeWeek": 554,
-    "timeMonth": 539,
+    "timeDay": 604,
+    "timeWeek": 594,
+    "timeMonth": 547,
     "timeYear": 1452,
     "dailyMinutesDown": {}
   },
@@ -166,7 +166,7 @@
     "url": "https://mbgd.nibb.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/mbgd.nibb.ac.jp.ico",
     "slug": "microbial-genome-database",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -174,9 +174,9 @@
     "uptimeYear": "100.00%",
     "time": 2158,
     "timeDay": 2042,
-    "timeWeek": 1714,
+    "timeWeek": 1696,
     "timeMonth": 3592,
-    "timeYear": 2219,
+    "timeYear": 2220,
     "dailyMinutesDown": {}
   },
   {
@@ -191,10 +191,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 550,
-    "timeDay": 10131,
-    "timeWeek": 2907,
-    "timeMonth": 1042,
-    "timeYear": 521,
+    "timeDay": 6820,
+    "timeWeek": 2877,
+    "timeMonth": 1015,
+    "timeYear": 520,
     "dailyMinutesDown": {}
   },
   {
@@ -209,9 +209,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 98,
-    "timeDay": 35,
-    "timeWeek": 38,
-    "timeMonth": 47,
+    "timeDay": 49,
+    "timeWeek": 39,
+    "timeMonth": 48,
     "timeYear": 77,
     "dailyMinutesDown": {}
   },
@@ -230,7 +230,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 737,
+    "timeYear": 738,
     "dailyMinutesDown": {}
   },
   {
@@ -248,7 +248,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 3215,
-    "timeYear": 3233,
+    "timeYear": 3238,
     "dailyMinutesDown": {}
   },
   {
@@ -266,7 +266,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 761,
-    "timeYear": 1892,
+    "timeYear": 1893,
     "dailyMinutesDown": {}
   },
   {
@@ -284,7 +284,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1089,
+    "timeYear": 1091,
     "dailyMinutesDown": {}
   }
 ]
