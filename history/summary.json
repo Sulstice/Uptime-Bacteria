@@ -120,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 4165,
     "timeDay": 2775,
-    "timeWeek": 2993,
+    "timeWeek": 3048,
     "timeMonth": 6301,
     "timeYear": 4432,
     "dailyMinutesDown": {}
@@ -166,17 +166,17 @@
     "url": "https://mbgd.nibb.ac.jp/",
     "icon": "https://icons.duckduckgo.com/ip3/mbgd.nibb.ac.jp.ico",
     "slug": "microbial-genome-database",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2156,
-    "timeDay": 1547,
-    "timeWeek": 1573,
-    "timeMonth": 3643,
-    "timeYear": 2215,
+    "timeDay": 1432,
+    "timeWeek": 1546,
+    "timeMonth": 3578,
+    "timeYear": 2213,
     "dailyMinutesDown": {}
   },
   {
@@ -248,7 +248,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 650,
-    "timeYear": 3283,
+    "timeYear": 3277,
     "dailyMinutesDown": {}
   },
   {
